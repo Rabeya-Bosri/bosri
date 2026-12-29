@@ -3,33 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rabeya Bosri | Noted</title>
+  <title>Rabeya Bosri</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand">
-        <a href="index.html" style="color:inherit; text-decoration:none;">
-          Rabeya Bosri
-        </a>
-      </div>
-
-    <nav class="nav" aria-label="Main navigation">
-      <a href="publication.html">Publications</a>
-     <a href="teaching.html">TA</a> 
-     <!-- <a href="notes.html">Noted</a> -->
-     <a href="resume.html">Failure Resume</a>
-     <a href="blog/resource.html">Blog</a>
-       <a href="life.html">Life</a>
-  
-    </nav>
-
-
-    </div>
-  </header>
-
-</header>
+<script src="header.js"></script>
 
 <!-- Decorative Cats -->
 <img src="images/cats/cat-top.png" class="cat cat-top" alt="">
@@ -51,36 +29,7 @@
 <main class="page">
 
 
-    <aside class="sidebar">
-      <div class="profile-photo">
-        <img src="images/4.jpeg" alt="Portrait of Rabeya Bosri" />
-      </div>
-
-      <h1>Rabeya Bosri</h1>
-      <p class="role">PhD Student</p>
-      <p class="affiliation">University of Alberta</p>
-      <p class="role">President</p>
-      <p class="affiliation">Computing Science Graduate Student Association (CSGSA)</p>
-
-      <div class="meta">
-        <div class="meta-item">
-          <span class="icon">📍</span>
-          <span>Edmonton, Canada</span>
-        </div>
-
-        <div class="meta-item">
-          <span class="icon">✉️</span>
-          <a href="mailto:bosri@ualberta.ca">Email</a>
-        </div>
-
-        <div class="meta-item">
-          <span class="icon">🎓</span>
-          <a href="https://scholar.google.com/citations?user=mUgZ1usAAAAJ&hl=en">
-            Google Scholar
-          </a>
-        </div>
-      </div>
-    </aside>
+    <script src="sidebar.js"></script>
 
 
 
@@ -89,8 +38,8 @@
         <h1>About</h1>
         <p>
           
-       I am a PhD student in <a href="https://www.ualberta.ca/en/computing-science/index.html"> Computing Science </a> at the <a href="https://www.ualberta.ca/">University of Alberta</a>, under the supervison of <a href="https://bkacsmar.github.io/">  Bailey Kacsmar </a> at <a href="https://pupsresearchlab.github.io/"> PUPS: Practical Usable Privacy and Security Research Lab.</a>
-       My research interest can be expressed as <strong> <em>  “fighting an uphill battle” </em> </strong> when it comes to privacy. On one side, there’s the technical challenge of ensuring privacy. On the other, as a user, I want privacy, but the current systems make it hard to achieve. I see the problem through two perspectives: (i) as a CS grad student, and (ii) as an everyday person moving through apps and websites all day. If you are curious about what I mean by these, then visit <a href="https://rabeya-bosri.github.io/bosri/blog/research_statement.html">here</a>
+       I am a PhD student in <a href="https://www.ualberta.ca/en/computing-science/index.html"> Computing Science </a> at the <a href="https://www.ualberta.ca/">University of Alberta</a>, under the supervision of <a href="https://bkacsmar.github.io/">  Bailey Kacsmar </a> at <a href="https://pupsresearchlab.github.io/"> PUPS: Practical Usable Privacy and Security Research Lab.</a>
+       My research interest can be expressed as <strong> <em>  “fighting an uphill battle” </em> </strong> when it comes to privacy. On one side, there’s the technical challenge of ensuring privacy. On the other, as a user, I want privacy, but the current systems make it hard to achieve. If you are curious about what I mean by these, then visit <a href="https://rabeya-bosri.github.io/bosri/blog/research_statement.html">here</a>
  
         </p>
         <p>Prior to joining my PhD, I received my MSc in Computer Science from the University of Alberta. Before joining the University of Alberta, I worked as a <a href="https://cyber.cs.cityu.edu.hk/en/home/index.html"> Research Assistant  </a> at the <a href="https://www.cityu.edu.hk/en">City University of Hong Kong, Hong Kong. </a></p>
@@ -140,12 +89,13 @@
 
 <section class="comic-section">
  
-    <div class="comic">
-      <img src="images/comic.png" alt="PhD Comic" />
-        <p>  
-      <a href="https://phdcomics.com/comics/archive.php?comicid=1286">Source</a>
-    </p>
-    </div>
+    <figure class="comic">
+      <img src="images/comic.png" alt="PhD Comics: The Research Cycle" />
+      <figcaption>
+        <em>Piled Higher and Deeper</em> by Jorge Cham ·
+        <a href="https://phdcomics.com/comics/archive.php?comicid=1286">Source</a>
+      </figcaption>
+    </figure>
 
     <!--    
      <p class="comic-caption">
@@ -156,45 +106,6 @@
  
 </section>
 
-<style>
-  .comic-section {
-    display: flex;
-    justify-content: center;
-    margin: 50px 0;
-  }
-
-  .comic-box {
-    max-width: 400px;
-    width: 90%;
-    background: #f5f5f5;
-    border: 1px solid #ccc;
-    border-radius: 12px;
-    padding: 40px 30px;
-    text-align: center;
-  }
-
-  .comic img {
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-  }
-
-  .comic-caption {
-    margin-top: 25px;
-    font-size: 20px;
-    line-height: 1.6;
-    color: #555;
-  }
-
-  .comic-caption a {
-    color: #0066cc;
-    text-decoration: none;
-  }
-
-  .comic-caption a:hover {
-    text-decoration: underline;
-  }
-</style>
 
     </div>
   </main>
